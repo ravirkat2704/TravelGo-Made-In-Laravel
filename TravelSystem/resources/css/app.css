@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Smooth transitions everywhere */
+* {
+    transition: all 0.25s ease-in-out;
+}
+
+/* Page fade in */
+body {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ===== GLOBAL POLISH ===== */
+* { transition: all .2s ease-in-out; }
+
+body {
+  animation: fadeIn .4s ease-in-out;
+  background: #f3f4f6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.06);
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  border-radius: 10px;
+  padding: 8px 14px;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+.btn:hover { transform: scale(1.05); }
+.btn:active { transform: scale(.95); }
+
+.btn-primary { background: #f97316; }
+.btn-green   { background: #22c55e; }
+.btn-red     { background: #ef4444; }
+.btn-blue    { background: #3b82f6; }
+.btn-dark    { background: #111827; }
+
+/* Badges */
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #fff;
+  font-weight: 600;
+}
+.badge-green  { background: #22c55e; }
+.badge-yellow { background: #eab308; }
+.badge-red    { background: #ef4444; }
+
+/* Table polish */
+.table-row:hover {
+  background: #f9fafb;
+  transform: scale(1.005);
+}
